@@ -83,7 +83,6 @@ function pie() {
     </div>
     <div class="footer-bottom">
       <span>© ${anio} NEXORA SOLUTIONS. Todos los derechos reservados.</span>
-      <span>Proyecto académico · Parcial III · Datos de contacto de ejemplo</span>
     </div>
   </div>`;
 }
