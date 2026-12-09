@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 60" role="img" aria-label="NEXORA SOLUTIONS">
+  <rect x="4" y="6" width="48" height="48" rx="13" fill="#14243A" stroke="#C6A15B" stroke-opacity=".45" stroke-width="1.5"/>
+  <path d="M19 39V21l18 18V21" fill="none" stroke="#C6A15B" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="19" cy="21" r="3.4" fill="#F7F7F4"/><circle cx="37" cy="39" r="3.4" fill="#F7F7F4"/>
+  <circle cx="19" cy="39" r="2.4" fill="#AAB7C4"/><circle cx="37" cy="21" r="2.4" fill="#AAB7C4"/>
+  <text x="66" y="34" font-family="Manrope, Inter, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="4" fill="#14243A">NEXORA</text>
+  <text x="67" y="49" font-family="Manrope, Inter, Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="6.2" fill="#C6A15B">SOLUTIONS</text>
+</svg>
