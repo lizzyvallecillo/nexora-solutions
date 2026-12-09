@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <title>Contacto · NEXORA SOLUTIONS</title>
+  <meta name="description" content="Contacta a NEXORA SOLUTIONS: ubicación, teléfono, correo, horario de atención y formulario de contacto.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#14243A">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Ruta"><a href="index.html">Inicio</a> / <span>Contacto</span></nav>
+        <span class="eyebrow">Contacto</span>
+        <h1>Hablemos de tu proyecto</h1>
+        <p>Escríbenos o visítanos. Un asesor te responderá en menos de 24 horas hábiles.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <!-- Información de contacto -->
+        <div class="info-list">
+          <div class="notice" data-reveal>
+            <i data-icon="info"></i>
+            <span><strong>Datos de ejemplo (ficticios).</strong> La ubicación, el teléfono y el correo se reemplazarán cuando se definan los datos finales de la empresa.</span>
+          </div>
+          <div class="info-card" data-reveal>
+            <span class="info-card__icon"><i data-icon="map-pin"></i></span>
+            <div><h3>Ubicación</h3><p>Col. Palmira, Ave. República de Chile<br>Tegucigalpa, Honduras</p></div>
+          </div>
+          <div class="info-card" data-reveal>
+            <span class="info-card__icon"><i data-icon="phone"></i></span>
+            <div><h3>Teléfono</h3><p>+504 2200-0000<br>WhatsApp: +504 9900-0000</p></div>
+          </div>
+          <div class="info-card" data-reveal>
+            <span class="info-card__icon"><i data-icon="mail"></i></span>
+            <div><h3>Correo electrónico</h3><p>contacto@nexora.test<br>soporte@nexora.test</p></div>
+          </div>
+          <div class="info-card" data-reveal>
+            <span class="info-card__icon"><i data-icon="clock"></i></span>
+            <div><h3>Horario de atención</h3><p>Lunes a viernes: 8:00 a. m. – 5:00 p. m.<br>Sábado: 8:00 a. m. – 12:00 m.</p></div>
+          </div>
+          <div class="map-card" data-reveal aria-hidden="true">
+            <span class="map-card__pin"><i data-icon="map-pin"></i></span>
+            <span class="map-card__label">Tegucigalpa, Honduras</span>
+          </div>
+        </div>
+
+        <!-- Formulario -->
+        <div class="card form-card" data-reveal>
+          <span class="eyebrow">Formulario</span>
+          <h2 style="margin-top:12px">Envíanos un mensaje</h2>
+          <p>Los campos marcados con * son obligatorios.</p>
+
+          <form id="form-contacto" class="form-grid" novalidate>
+            <div class="field">
+              <label for="nombre">Nombre completo *</label>
+              <input id="nombre" name="nombre" type="text" autocomplete="name" maxlength="100" placeholder="Ej.: María López">
+              <small class="field__error"></small>
+            </div>
+            <div class="field">
+              <label for="correo">Correo electrónico *</label>
+              <input id="correo" name="correo" type="email" autocomplete="email" maxlength="120" placeholder="tucorreo@ejemplo.com">
+              <small class="field__error"></small>
+            </div>
+            <div class="field">
+              <label for="telefono">Teléfono <span class="opt">(opcional)</span></label>
+              <input id="telefono" name="telefono" type="tel" autocomplete="tel" maxlength="20" placeholder="+504 9999-9999">
+              <small class="field__error"></small>
+            </div>
+            <div class="field">
+              <label for="servicio">Servicio de interés</label>
+              <select id="servicio" name="servicio">
+                <option value="">Consulta general</option>
+              </select>
+            </div>
+            <div class="field span-2">
+              <label for="asunto">Asunto *</label>
+              <input id="asunto" name="asunto" type="text" maxlength="150" placeholder="¿En qué podemos ayudarte?">
+              <small class="field__error"></small>
+            </div>
+            <div class="field span-2">
+              <label for="mensaje">Mensaje *</label>
+              <textarea id="mensaje" name="mensaje" maxlength="2000" placeholder="Describe tu necesidad con el mayor detalle posible…"></textarea>
+              <div class="field__hint"><small class="field__error"></small><span id="contador">0 / 2000</span></div>
+            </div>
+            <div class="field span-2">
+              <label class="check"><input type="checkbox" id="acepto"> Acepto que NEXORA SOLUTIONS use estos datos solo para responder mi solicitud.</label>
+              <small class="field__error"></small>
+            </div>
+            <div class="span-2">
+              <button type="submit" class="btn btn--gold btn--block" id="btn-enviar">Enviar mensaje <i data-icon="send"></i></button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+  <script type="module" src="assets/js/contacto.js"></script>
+</body>
+</html>

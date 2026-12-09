@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Iniciar sesión · NEXORA SOLUTIONS</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#14243A">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <main class="auth">
+    <!-- Panel de marca (solo escritorio) -->
+    <aside class="auth__side">
+      <div id="logo-lateral"></div>
+      <div>
+        <span class="eyebrow">Panel de gestión</span>
+        <h1>Administra NEXORA <span>desde un solo lugar.</span></h1>
+        <p>Acceso exclusivo para el personal autorizado. Cada acción queda protegida según tu rol.</p>
+        <ul class="auth__list">
+          <li><span><i data-icon="layers"></i></span> Publica y actualiza servicios</li>
+          <li><span><i data-icon="inbox"></i></span> Atiende los mensajes de clientes</li>
+          <li><span><i data-icon="users"></i></span> Administra usuarios y roles</li>
+          <li><span><i data-icon="shield"></i></span> Seguridad con Supabase y RLS</li>
+        </ul>
+      </div>
+      <p class="auth__foot">© NEXORA SOLUTIONS · Uso interno</p>
+    </aside>
+
+    <!-- Formulario -->
+    <section class="auth__main">
+      <div class="auth__card">
+        <div class="auth__mobile-brand" id="logo-movil"></div>
+        <h2>Iniciar sesión</h2>
+        <p>Ingresa con tu cuenta de personal autorizado.</p>
+
+        <div class="notice notice--info" id="aviso-config" hidden style="margin-bottom:20px">
+          <i data-icon="info"></i>
+          <span>Supabase aún no está conectado. Configura <strong>assets/js/config.js</strong> para habilitar el acceso.</span>
+        </div>
+
+        <form id="form-login" novalidate>
+          <div class="field">
+            <label for="correo">Correo electrónico</label>
+            <div class="input-wrap">
+              <i data-icon="mail"></i>
+              <input id="correo" type="email" autocomplete="username" placeholder="usuario@nexora.test">
+            </div>
+            <small class="field__error"></small>
+          </div>
+          <div class="field">
+            <label for="password">Contraseña</label>
+            <div class="input-wrap">
+              <i data-icon="lock"></i>
+              <input id="password" type="password" autocomplete="current-password" placeholder="••••••••">
+              <button type="button" class="toggle-pass" id="toggle-pass" aria-label="Mostrar contraseña"><i data-icon="eye"></i></button>
+            </div>
+            <small class="field__error"></small>
+          </div>
+          <button type="submit" class="btn btn--gold btn--block" id="btn-entrar">Entrar al panel <i data-icon="arrow-right"></i></button>
+        </form>
+
+        <a href="index.html" class="auth__back"><i data-icon="arrow-left"></i> Volver al sitio web</a>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="assets/js/login.js"></script>
+</body>
+</html>
